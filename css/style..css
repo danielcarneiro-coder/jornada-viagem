@@ -1,5 +1,23 @@
-* {
+:root {
+    --background-primary-color: #fff;
+    --background-secondary-color: #e0e0e0;
+    --background-tertiary-color: #000000;
+    
+    --button-primary-color: #8F0101;
+    --button-secondary-color: #B81515;
+
+    --text-primary-color: #222222;
+    --text-secondary-color: #ffffff;    
+
+}
+
+body, img,h1, p, fieldset, label, input, button, select, textarea, button, a {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}   
+
+h1 {
+
+    color: var(--text-primary-color);
 }
