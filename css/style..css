@@ -46,3 +46,7 @@ h1 {
   color: var(--primary-color);
   font-weight: var(--title-weight);
 }
+
+header {
+  background-color: black;
+}
