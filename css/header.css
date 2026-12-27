@@ -24,14 +24,11 @@ input[type="checkbox"]:checked ~ nav{
 }
 
 nav {
-  display: none;
- 
+  display: none; 
 }
-
 .navigation-menu {
   margin-top: 24px;
 }
-
 .list-links{
   list-style: none;
   
